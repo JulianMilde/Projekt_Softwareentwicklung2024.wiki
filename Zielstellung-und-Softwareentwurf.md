@@ -3,7 +3,7 @@
 
 
 
-```## Aktivitätsdiagramm
+## Aktivitätsdiagramm
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#ffcc00', 'primaryBorderColor': '#ffcc00', 'primaryTextColor': '#000000'}}}%%
