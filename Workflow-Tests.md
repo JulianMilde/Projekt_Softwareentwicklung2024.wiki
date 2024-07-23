@@ -1,10 +1,21 @@
-# Erläuterung der Tests und des Umgangs mit gefundenen Fehlern
-## Allgemein
+# **Dokumentationen**
+
+## Installationsdokumentation
+
+## Benutzerdokumentation
+
+## Datendokumentation
+
+## Entwicklungsdokumentation
+
+## Testdokumentation
+
+### Allgemeine Einstellungen zu Tests
 Es wurde festgelegt, dass Commits nur dann erfolgreich sind, wenn sie die integrierten Tests bestanden haben. Ansonsten schlägt der Commit fehl.
 
 
-## Erläuterungen der Tests für das Programm der Isolinienkarte
 
+### Testdokumentation für das Isolinien-Programm
 Der erste Test, **_ReadCsvAsync_ValidFile_ReturnsPointsList_**, prüft, ob die CSV-Datei korrekt gelesen wird und eine Liste von Punkten zurückgibt. Er dient dazu, um festzustellen ob das Einlesen der CSV-Datei wirklich funktioniert.
 
 Der nächste Test **_ReadCsvAsync_EmptyFile_ReturnsEmptyList_** dient dem Fall einer leeren Datei. Er soll dafür sorgen, dass kein Fehler entsteht, wenn die Datei leer ist, sondern eine leere Liste ausgegeben wird.
