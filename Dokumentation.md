@@ -13,7 +13,7 @@ Benötigte Software:
 
 Benötigte Pakete (über NuGet Paketmanager):                                                                                                              
 Für IsolinesProj:
-- OxyPlot.Core, Version 2.1.0 
+- OxyPlot.Core, Version 2.1.0 (Version 2.1.2 funktioniert auch, wurde aber weniger getestet)
 - OxyPlot.WindowsForms, Version 2.1.0
 - Statiq.Web.GitHub, Version 1.0.0-beta.60   
                                                                                                          
