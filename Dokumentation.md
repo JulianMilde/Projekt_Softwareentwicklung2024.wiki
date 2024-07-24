@@ -1,7 +1,8 @@
 # Installationsdokumentation
 Die Informationen zu benötigten Paketen, der erforderlichen Software und den benutzten Versionen befindet sich in der Readme-Datei.                 
 Falls dort jedoch Fehler aufgetreten sein sollten, befinden sich diese Informationen auch hier:                                                       
-Benötigte Software:                                                                                                                                  
+Benötigte Software:     
+- mindestens Windows 6.1                                                                                                                             
 - IDE: Visual Studio, Visual Studio Code oder ähnliche
 - .net8.0
 - Github zum Hosten des Repositorys und Zusammenarbeit sowie Github Actions für Tests und Dokumentation
@@ -11,9 +12,17 @@ Benötigte Software:
 - verschiedene Pakete 
 
 Benötigte Pakete (über NuGet Paketmanager):
-- OxyPlot.Core, Version 2.1.0 für Isolinienkarte bzw. Version 2.1.2 für Vertikalgradient
+Für IsolineProj.cs:
+- OxyPlot.Core, Version 2.1.0 
 - OxyPlot.WindowsForms, Version 2.1.0
 - Statiq.Web.GitHub, Version 1.0.0-beta.60
+Für TestIsolineProj.cs:
+- coverlet.collector, Version 3.1.0
+- Microsoft.NET.Test.Sdk, Version 17.8.0
+- xunit, Version 2.4.1
+- xunit.runner.visualstudio, Version 2.4.3
+- OxyPlot.Core, Version 2.1.0
+- OxyPlot.WindowsForms, Version 2.1.0
 
 
 
