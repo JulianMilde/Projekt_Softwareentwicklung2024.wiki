@@ -9,7 +9,7 @@ Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentatio
 ## Datendokumentation
 
 ## Entwicklungsdokumentation
-Beteiligte Personen: Tom Arzig und Julian Milde
+Beteiligte Personen: Tom Arzig und Julian Milde                                                                                                       
 **Entwicklungsschritt 1: Finden des Themas der Projektarbeit**
 Zur Diskussion standen die Entwicklung eines Spiels und die Auswertung der Magnetischen Kartierung im Rahmen des Grundlagenpraktikums des Moduls Einführung in die Geophysik. Die Entscheidung fiel auf die Auswertung der Magnetischen Kartierung.
 
