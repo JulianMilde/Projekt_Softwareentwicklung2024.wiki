@@ -31,6 +31,18 @@ Der Test **_ScalarField_Interpolate_SmallNumberOfPoints_ReturnsValidArray_** tes
 
 Schließlich überprüft der Test **_ScalarField_Constructor_NullPoints_ThrowsArgumentNullException_**, ob der Konstruktor der ScalarField-Klasse eine ArgumentNullException auswirft, wenn null übergeben wird. 
 
+### Testdokumentation für das Vertikalgradientenprogramm
+Der Test **_CSVReader_ShouldReadCSVCorrectly_** überprüft, ob der "CSV-Reader" die CSV-Datei korrekt einliest und die Werte in die entsprechenden Listen überträgt.
+
+Der nächste Test **_GradientCalculator_ShouldCalculateGradientsCorrectly_** prüft, ob die Gradienten von "GradientCalculator" richtig berechnet werden. Dafür werden die berechneten Gradienten mit den erwarteten Gradienten verglichen.
+
+**_GradientCalculator_ShouldFindMaxGradientIndex_** testet, ob "GradientCalculator" den Index des höchsten Gradienten findet. Auch hier wird ein erwarteter Wert zum Vergleich herangezogen.
+
+Der Test **_GradientCalculator_ShouldCalculateDepthCorrectly_** prüft, ob die Methode "CalculateDepth" die Tiefe der Anomalie korrekt berechnet. Wie bei den zwei vorherigen Tests wird auch hier ein Wert für die Tiefe anhand gegebener Ausgangsgrößen berechnet und mit dem erwarteten Wert verglichen.
+
+**_PlotGenerator_ShouldCreatePlotFile_** überprüft, ob die Methode "CreatePlot" die Plotdatei korrekt erstellt. Dafür wird geprüft, ob die Datei "Vertikalgradient.svg" nach der Erstellung der Plotdatei existiert.
+
+Zuletzt wird "AnomalyAnalyzer" mit dem Test **_AnomalyAnalyzer_ShouldAnalyzeAnomalyCorrectly_** getestet. Der Test stellt sicher, dass die Ausgabe den erwarteten Text enthält und die Datei mit dem Diagramm des Vertikalgradienten "Vertikalgradient.svg" erstellt wird.
 
 
 
