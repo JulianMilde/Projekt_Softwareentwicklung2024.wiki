@@ -1,5 +1,19 @@
 # Installationsdokumentation
-Die Informationen zu benötigten Paketen, der erforderlichen Software und den benutzten Versionen befindet sich in der Readme-Datei.
+Die Informationen zu benötigten Paketen, der erforderlichen Software und den benutzten Versionen befindet sich in der Readme-Datei.                 
+Falls dort jedoch Fehler aufgetreten sein sollten, befinden sich diese Informationen auch hier:                                                       
+Benötigte Software:                                                                                                                                  
+- IDE: Visual Studio, Visual Studio Code oder ähnliche
+- .net8.0
+- Github zum Hosten des Repositorys und Zusammenarbeit sowie Github Actions für Tests und Dokumentation
+- Statiq für Dokumentation
+- NuGet für Paketverwaltung
+- xUnit als Test-Framework
+- verschiedene Pakete 
+
+Benötigte Pakete (über NuGet Paketmanager):
+- Oxyplot
+
+
 
 # Benutzerdokumentation
 Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentationskommentaren ///). Dort werden mit "summary" der Inhalt und die Funktionsweise von Klassen und Methoden kurz erklärt, sowie bei Bedarf mit "param" enthaltene Parameter/Variablen aufgeführt und mit "returns" Rückgabewerte angegeben.
