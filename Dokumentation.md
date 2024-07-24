@@ -28,7 +28,7 @@ Zuletzt erarbeitete jeder zu seinem jeweiligen Teilprogramm automatische Tests u
 Die Teilprogramme wurden in den Main Branch gemerged und es wurde zusätzlich ein Tutorial-Video zur Erklärung des Projekts angefertigt und hochgeladen.
 
 
-## Testdokumentation
+# Testdokumentation
 
 ## Allgemeine Einstellungen zu Tests
 Es wurde festgelegt, dass Commits nur dann erfolgreich sind, wenn sie die integrierten Tests bestanden haben. Ansonsten schlägt der Commit fehl.
