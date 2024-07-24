@@ -13,7 +13,7 @@ Die Informationen zu benötigten Paketen, der erforderlichen Software und den be
 
 ### Allgemeine Einstellungen zu Tests
 Es wurde festgelegt, dass Commits nur dann erfolgreich sind, wenn sie die integrierten Tests bestanden haben. Ansonsten schlägt der Commit fehl.
-Tests wurden sowohl lokal, als auch über den Workflow durchgeführt. Die Dateien wurden nur dann auf GitHub gepusht, wenn diese Test auch erfolgreich waren.
+Tests wurden sowohl lokal, als auch über den Workflow durchgeführt. Die Dateien wurden nur dann auf GitHub gepusht, wenn diese Tests auch erfolgreich waren.
 
 
 ### Testdokumentation für das Isolinien-Programm
