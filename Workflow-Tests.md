@@ -9,6 +9,12 @@ Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentatio
 ## Datendokumentation
 
 ## Entwicklungsdokumentation
+Beteiligte Personen: Tom Arzig und Julian Milde
+**Entwicklungsschritt 1: Finden des Themas der Projektarbeit**
+Zur Diskussion standen die Entwicklung eines Spiels und die Auswertung der Magnetischen Kartierung im Rahmen des Grundlagenpraktikums des Moduls Einführung in die Geophysik. Die Entscheidung fiel auf die Auswertung der Magnetischen Kartierung.
+
+**Entwicklungsschritt 2: Mögliche Umsetzungsvarianten**
+Einlesen in das Thema sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten.
 
 ## Testdokumentation
 
