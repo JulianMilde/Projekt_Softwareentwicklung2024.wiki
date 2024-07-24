@@ -1,8 +1,8 @@
 # Installationsdokumentation
-Die Informationen zu benötigten Paketen, der erforderlichen Software und den benutzten Versionen befindet sich in der Readme-Datei.                 
-Falls dort jedoch Fehler aufgetreten sein sollten, befinden sich diese Informationen auch hier:                                                       
+Hier befinden sich Informationen zu den benötigten Paketen und Softwarevoraussetzungen.
+                                                      
 Benötigte Software:     
-- mindestens Windows 6.1                                                                                                                             
+- mindestens Windows 6.1                                                                                                                          
 - IDE: Visual Studio, Visual Studio Code oder ähnliche
 - .net8.0
 - Github zum Hosten des Repositorys und Zusammenarbeit sowie Github Actions für Tests und Dokumentation
@@ -39,14 +39,13 @@ Für TestVerticalGradient:
 
 
 # Benutzerdokumentation
-Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentationskommentaren ///). Dort werden mit "summary" der Inhalt und die Funktionsweise von Klassen und Methoden kurz erklärt, sowie bei Bedarf mit "param" enthaltene Parameter/Variablen aufgeführt und mit "returns" Rückgabewerte angegeben.
+Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentationskommentaren ///). Dort werden mit "summary" der Inhalt und die Funktionsweise von Klassen und Methoden kurz erklärt, sowie bei Bedarf mit "param" enthaltene Parameter/Variablen aufgeführt und mit "returns" Rückgabewerte angegeben. Zusätzlich befindet sich in der ReadMe file ein Link zu den mit Doxygen erstellten Dokumentationen. Um diese durchzuführen wurden zahlreiche Kommentare benötigt, die die Übersichtlichkeit vom Code einschränken. Deshalb sind in den auf GitHub befindlichen Programmen kürzere Kommentare enthalten.
 
 # Datendokumentation
-Ein Klassendiagramm wurde bereits für den Softwareentwurf erstellt.                                                                                  
+Ein Klassendiagramm wurde bereits für den Softwareentwurf erstellt, von diesen sind wir jedoch teils abgewichen. Auch hier lassen sich Informationen zur Datendokumentation bei der durch Doxygen erstellten Dokumentation finden.                                                                               
 Im Teilprogramm des Vertikalgradienten werden die Daten für die x-Koordinate sowie für die gemessenen magnetischen Feldstärkewerte in Höhe 1 und 2 aus der selbst erstellten CSV-Datei Vertikalgradient.csv eingelesen und in Listen überführt. Die Daten für Höhe 1 und Höhe 2 werden über die Kommandozeile vom Benutzer eingegeben und in den Variablen double h1 und double h2 gespeichert. Dabei ist die Benutzereingabe so konfiguriert, dass nur positive Eingaben für die Höhe angenommen werden, da negative Eingaben im physikalischen Kontext keinen Sinn ergeben würden. Die Daten werden verarbeitet, die Ausgabe erfolgt in Form eines Diagrammes des Vertikalgradienten Vertikalgradient.svg sowie der Ausgabe der Tiefe und des Auswertungstextes über die Konsole.                                                                                                                                           
-Im Teilprogramm der Isolinienkarte werden die Daten für die x- und y-Koordinate sowie für die gemessene magnetische Feldstärke aus der ebenso selbst erstellten CSV-Datei test.csv eingelesen und in Listen abgespeichert. Die Daten werden verarbeitet und in Form einer Isolinienkarte (IsolineMap.png) wieder ausgegeben.                                                                                                                
-Die Datenverarbeitung wurde erfolgreich implementiert und lokal getestet. Beim Testen auf Github sind allerdings Probleme aufgetreten (siehe Entwicklungsdokumentation).
-
+Im Teilprogramm der Isolinienkarte werden die Daten für die x- und y-Koordinate sowie für die gemessene magnetische Feldstärke aus der ebenso selbst erstellten CSV-Datei test.csv eingelesen und in Listen abgespeichert und interpoliert. Die Daten werden verarbeitet und in Form einer Isolinienkarte wieder ausgegeben.                                                                                                                
+Die Datenverarbeitung wurde erfolgreich implementiert und lokal getestet.
 # Entwicklungsdokumentation
 Beteiligte Personen: Tom Arzig und Julian Milde
                                                                                                        
@@ -102,7 +101,7 @@ Der Test **_GradientCalculator_ShouldCalculateDepthCorrectly_** prüft, ob die M
 
 Zuletzt wird "AnomalyAnalyzer" mit dem Test **_AnomalyAnalyzer_ShouldAnalyzeAnomalyCorrectly_** getestet. Der Test stellt sicher, dass die Ausgabe den erwarteten Text enthält und die Datei mit dem Diagramm des Vertikalgradienten "Vertikalgradient.svg" erstellt wird.
 
-
+# Erklärung des Workflows
 
 
 
