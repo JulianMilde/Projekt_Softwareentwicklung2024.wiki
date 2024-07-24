@@ -1,14 +1,12 @@
-# **Dokumentationen**
-
-## Installationsdokumentation
+# Installationsdokumentation
 Die Informationen zu benötigten Paketen, der erforderlichen Software und den benutzten Versionen befindet sich in der Readme-Datei.
 
-## Benutzerdokumentation
+# Benutzerdokumentation
 Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentationskommentaren ///). Dort werden mit "summary" der Inhalt und die Funktionsweise von Klassen und Methoden kurz erklärt, sowie bei Bedarf mit "param" enthaltene Parameter/Variablen aufgeführt und mit "returns" Rückgabewerte angegeben.
 
-## Datendokumentation
+# Datendokumentation
 
-## Entwicklungsdokumentation
+# Entwicklungsdokumentation
 Beteiligte Personen: Tom Arzig und Julian Milde
                                                                                                        
 **Entwicklungsschritt 1: Finden des Themas der Projektarbeit und Zielsetzung**                                                                                       
@@ -30,12 +28,12 @@ Die Teilprogramme wurden in den Main Branch gemerged und es wurde zusätzlich ei
 
 ## Testdokumentation
 
-### Allgemeine Einstellungen zu Tests
+## Allgemeine Einstellungen zu Tests
 Es wurde festgelegt, dass Commits nur dann erfolgreich sind, wenn sie die integrierten Tests bestanden haben. Ansonsten schlägt der Commit fehl.
 Tests wurden sowohl lokal, als auch über den Workflow durchgeführt. Die Dateien wurden nur dann auf GitHub gepusht, wenn diese Tests auch erfolgreich waren.
 
 
-### Testdokumentation für das Isolinien-Programm
+## Testdokumentation für das Isolinien-Programm
 Der erste Test, **_ReadCsvAsync_ValidFile_ReturnsPointsList_**, prüft, ob die CSV-Datei korrekt gelesen wird und eine Liste von Punkten zurückgibt. Er dient dazu, um festzustellen ob das Einlesen der CSV-Datei wirklich funktioniert.
 
 Der nächste Test **_ReadCsvAsync_EmptyFile_ReturnsEmptyList_** dient dem Fall einer leeren Datei. Er soll dafür sorgen, dass kein Fehler entsteht, wenn die Datei leer ist, sondern eine leere Liste ausgegeben wird.
