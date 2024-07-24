@@ -104,5 +104,13 @@ Zuletzt wird "AnomalyAnalyzer" mit dem Test **_AnomalyAnalyzer_ShouldAnalyzeAnom
 
 # Erklärung des Workflows
 
+Hier werden die einzelnen Bestandteile des verwendeten Workflows erklärt.
 
+"name" definiert den Namen des Workflows.              
+                                                                                                
+Der Abschnitt, der mit "on" beginnt, spezifiziert, wann der Workflow ausgeführt wird. Nämlich wenn ein push in einen spezifischen Branch bzw. ein pull-request in den main Branch durchgeführt wird.
+
+Im nächsten Abschnitt, der mit "job" beginnt, wird definiert, dass der Buildvorgang (job: build) auf dem neuesten Windows-Build-Agent ausgeführt wird.
+
+Danach kommt ein Abschnitt, der verschiedene Schritte definiert. Der erste Schritt ist das Auschecken des Repositorys bzw. des Branches oder Commits, welcher den Workflow ausgelöst hat. Als nächstes kommt ein Schritt, bei dem eine bestimmte .NET-Version installiert wird. Der nächste Schritt ist, alle NuGet-Abhängigkeiten der Lösung wiederherzustellen. Der darauffolgende Schritt fügt das Paket "Statiq.Web.Github" zur Projektdatei hinzu. Im nächsten Schritt wird der Buildvorgang für die Hauptlösung durchgeführt. Als nächstes wird der Buildvorgang für das Testprojekt durchgeführt. Danach kommt ein Schritt, in dem alle Tests durchgeführt werden. Als letztes kann optional noch die Umgebung kontrolliert werden.
 
