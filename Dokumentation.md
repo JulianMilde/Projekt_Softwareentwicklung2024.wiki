@@ -5,6 +5,9 @@ Die Informationen zu benötigten Paketen, der erforderlichen Software und den be
 Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentationskommentaren ///). Dort werden mit "summary" der Inhalt und die Funktionsweise von Klassen und Methoden kurz erklärt, sowie bei Bedarf mit "param" enthaltene Parameter/Variablen aufgeführt und mit "returns" Rückgabewerte angegeben.
 
 # Datendokumentation
+Ein Klassendiagramm wurde bereits für den Softwareentwurf erstellt.                                                                                  
+Im Teilprogramm des Vertikalgradienten werden die Daten für die x-Koordinate sowie für die gemessenen magnetischen Feldstärkewerte in Höhe 1 und 2 aus der selbst erstellten CSV-Datei Vertikalgradient.csv eingelesen. Die Daten für Höhe 1 und Höhe 2 werden über die Kommandozeile vom Benutzer eingegeben.                                                                                                                                            
+Im Teilprogramm der Isolinienkarte werden die Daten für 
 
 # Entwicklungsdokumentation
 Beteiligte Personen: Tom Arzig und Julian Milde
