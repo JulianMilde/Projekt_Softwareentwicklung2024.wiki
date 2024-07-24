@@ -4,6 +4,7 @@
 Die Informationen zu benötigten Paketen, der erforderlichen Software und den benutzten Versionen befindet sich in der Readme-Datei.
 
 ## Benutzerdokumentation
+Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentationskommentaren ///). Dort werden mit <summary> der Inhalt und die Funktionsweise von Klassen und Methoden kurz erklärt, sowie bei Bedarf mit <param> enthaltene Parameter/Variablen aufgeführt und mit <returns> Rückgabewerte angegeben.
 
 ## Datendokumentation
 
