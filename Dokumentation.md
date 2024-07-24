@@ -108,9 +108,10 @@ Hier werden die einzelnen Bestandteile des verwendeten Workflows erklärt.
 
 "name" definiert den Namen des Workflows.              
                                                                                                 
-Der Abschnitt, der mit "on" beginnt, spezifiziert, wann der Workflow ausgeführt wird. Nämlich wenn ein push in einen spezifischen Branch bzw. ein pull-request in den main Branch durchgeführt wird.
+Der Abschnitt, der mit "on" beginnt, spezifiziert, wann der Workflow ausgeführt wird. Nämlich wenn ein push in einen spezifischen Branch bzw. ein pull-request in dem main Branch durchgeführt wird.
 
 Im nächsten Abschnitt, der mit "job" beginnt, wird definiert, dass der Buildvorgang (job: build) auf dem neuesten Windows-Build-Agent ausgeführt wird.
 
-Danach kommt ein Abschnitt, der verschiedene Schritte definiert. Der erste Schritt ist das Auschecken des Repositorys bzw. des Branches oder Commits, welcher den Workflow ausgelöst hat. Als nächstes kommt ein Schritt, bei dem eine bestimmte .NET-Version installiert wird. Der nächste Schritt ist, alle NuGet-Abhängigkeiten der Lösung wiederherzustellen. Der darauffolgende Schritt fügt das Paket "Statiq.Web.Github" zur Projektdatei hinzu. Im nächsten Schritt wird der Buildvorgang für die Hauptlösung durchgeführt. Als nächstes wird der Buildvorgang für das Testprojekt durchgeführt. Danach kommt ein Schritt, in dem alle Tests durchgeführt werden. Als letztes kann optional noch die Umgebung kontrolliert werden.
-
+Danach kommt ein Abschnitt, der verschiedene Schritte definiert. Zuerst wird das Repository geklont, damit ein Zugriff auf den Code ermöglicht wird. Daraufhin .NET-Version 8.0.x installiert, um die benötigte Entwicklungsumgebung herzustellen.
+Des Weiteren werden alle NuGet-Abhängigkeiten und Pakete wiederhergestellt. Bevor die Tests erfolgen können wird das Haupt- und das Testprogramm gebaut. Danach werden dann die entsprechenden Tests durchgeführt (siehe Testprojekt). Als letztes wird dann nochmal die Umgebungskonfiguration kontrolliert.
+Wie bereits bei der Testdokumentation erklärt, haben wir uns dazu entschieden die Test zu erst lokal und dann über Github Actions auszuführen. Eine Absprache, welche Tests durchgeführt werden sollen erfolgt nicht direkt stattdessen wurden die jeweiligen Tests bei Github angeschaut.
