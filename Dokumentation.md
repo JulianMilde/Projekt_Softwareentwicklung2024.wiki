@@ -89,7 +89,7 @@ Der Test **_ScalarField_Interpolate_SmallNumberOfPoints_ReturnsValidArray_** tes
 
 Schließlich überprüft der Test **_ScalarField_Constructor_NullPoints_ThrowsArgumentNullException_**, ob der Konstruktor der ScalarField-Klasse eine ArgumentNullException auswirft, wenn null übergeben wird. 
 
-### Testdokumentation für das Vertikalgradientenprogramm
+## Testdokumentation für das Vertikalgradientenprogramm
 Der Test **_CSVReader_ShouldReadCSVCorrectly_** überprüft, ob der "CSV-Reader" die CSV-Datei korrekt einliest und die Werte in die entsprechenden Listen überträgt.
 
 Der nächste Test **_GradientCalculator_ShouldCalculateGradientsCorrectly_** prüft, ob die Gradienten von "GradientCalculator" richtig berechnet werden. Dafür werden die berechneten Gradienten mit den erwarteten Gradienten verglichen.
