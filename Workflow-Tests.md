@@ -10,11 +10,19 @@ Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentatio
 
 ## Entwicklungsdokumentation
 Beteiligte Personen: Tom Arzig und Julian Milde                                                                                                       
-**Entwicklungsschritt 1: Finden des Themas der Projektarbeit**
-Zur Diskussion standen die Entwicklung eines Spiels und die Auswertung der Magnetischen Kartierung im Rahmen des Grundlagenpraktikums des Moduls Einführung in die Geophysik. Die Entscheidung fiel auf die Auswertung der Magnetischen Kartierung.
+**Entwicklungsschritt 1: Finden des Themas der Projektarbeit und Zielsetzung**                                                                                       
+Zur Diskussion standen die Entwicklung eines Spiels und die Auswertung der Magnetischen Kartierung im Rahmen des Grundlagenpraktikums des Moduls Einführung in die Geophysik. Die Entscheidung fiel auf die Auswertung der Magnetischen Kartierung. Es sollte eine Isolinienkarte des Messgebiets sowie ein Diagramm des Vertikalgradienten erstellt werden. Außerdem sollte die Tiefe der gefundenen Anomalie berechnet und ein kurzer Auswertungstext ausgegeben werden.
 
-**Entwicklungsschritt 2: Mögliche Umsetzungsvarianten**
-Einlesen in das Thema sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten.
+**Entwicklungsschritt 2: Mögliche Umsetzungsvarianten**                                                                                             
+Einlesen in das Thema sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten. Letzten Endes fiel die Wahl auf verschiedene Oxyplot-Pakete.
+
+**Entwicklungsschritt 3: Softwareentwurf, Aufteilung der Arbeit und Programmierung der Codes**                                                                       
+Um die Arbeit möglichst gleichmäßig aufzuteilen, wurde folgende Teilung festgelegt: Julian --> Programmieren der Isolinienkarte; Tom --> Programmieren des Diagramms des Vertikalgradienten, der Tiefenberechnung und des Auswertungstextes.                                                                                                    
+Auf Github wurden Issues für den Softwareentwurf, die Isolinienkarte und den Vertikalgradienten, sowie für Tests und die Dokumentation erstellt. Der Softwareentwurf wurde im Wiki eingestellt. Danach wurden die zwei Teilprogramme ausgearbeitet, die später zusammengefügt werden sollten.
+
+**Entwicklungsschritt 4: Erstellung von Tests und Dokumentation, Arbeit am Github Repository**                                                                                    
+Zuletzt erarbeitete jeder zu seinem jeweiligen Teilprogramm automatische Tests und Dokumentation. Die Tests wurden erst lokal ausprobiert, wo nach einigen Problemen alles reibungslos funktionierte. Als versucht wurde die Programme und Tests auf Github hochzuladen, gab es allerdings viele Probleme, z.B. mit den Workflows. Weiterhin wurde im Wiki die Dokumentation des Projekts vorangetrieben.
+
 
 ## Testdokumentation
 
