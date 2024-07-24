@@ -1,5 +1,8 @@
 # Projekt_Softwareentwicklung2024
 
+## Allgemeine Informationen
+Die automatisch generierten Dokumentationen via Doxygen sind in der ReadMe file verlinkt. Des weiteren befindet sich dort ein Link zu einem Tutorial, in welchem die magnetische Kartierung und die Programme erklärt werden. Ausführlichere manuelle Dokumentation und die ursprünglichen Softwareentwürfe lassen sich im auf den entsprechenden Seiten im Wiki finden.
+
 ## Zielstellung
 Ziel dieses Projektes ist die Erstellung von Programmen, welche die Auswertung einer magnetischen Kartierung erleichtern. Im Rahmen des Moduls "Einführung in die Geophysik" wurde eine magnetische Kartierung vorgenommen. In der Auswertung sollte eine Isolinienkarte erstellt und der Vertikalgradient entlang einer Profilline graphisch dargestellt werden. Außerdem sollte die Tiefe einer möglichen Anomalie bestimmt werden.
 Dieses Projekt soll die Isolinienkarte, den Vertikalgradienten und die Tiefe bestimmen und einen kurzen Auswertungstext ausgeben.
