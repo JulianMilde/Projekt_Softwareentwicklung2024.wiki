@@ -15,19 +15,27 @@ Benötigte Pakete (über NuGet Paketmanager):
 Für IsolinesProj:
 - OxyPlot.Core, Version 2.1.0 
 - OxyPlot.WindowsForms, Version 2.1.0
-- Statiq.Web.GitHub, Version 1.0.0-beta.60
+- Statiq.Web.GitHub, Version 1.0.0-beta.60   
+                                                                                                         
 Für TestIsolineProj:                                                                                                                                    
 - coverlet.collector, Version 3.1.0
 - Microsoft.NET.Test.Sdk, Version 17.8.0
 - xunit, Version 2.4.1
 - xunit.runner.visualstudio, Version 2.4.3
 - OxyPlot.Core, Version 2.1.0
-- OxyPlot.WindowsForms, Version 2.1.0                                                                                                                 
+- OxyPlot.WindowsForms, Version 2.1.0      
+                                                                                                           
 Für VerticalGradient:
 - OxyPlot.Core, Version 2.1.2
-- OxyPlot.SkiaSharp, Version 2.1.2                                                                                                                   
+- OxyPlot.SkiaSharp, Version 2.1.2    
+                                                                                                               
 Für TestVerticalGradient:
--
+- coverlet.collector, Version 6.0.2
+- xunit, Version 2.4.1
+- xunit.runner.visualstudio, Version 2.4.3
+- Microsoft.NET.Test.Sdk, Version 17.10.0
+- OxyPlot.Core, Version 2.1.2
+- OxyPlot.SkiaSharp, Version 2.1.2
 
 
 # Benutzerdokumentation
