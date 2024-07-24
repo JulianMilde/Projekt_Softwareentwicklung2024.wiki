@@ -11,7 +11,9 @@ Benötigte Software:
 - verschiedene Pakete 
 
 Benötigte Pakete (über NuGet Paketmanager):
-- Oxyplot
+- OxyPlot.Core, Version 2.1.0 für Isolinienkarte bzw. Version 2.1.2 für Vertikalgradient
+- OxyPlot.WindowsForms, Version 2.1.0
+- Statiq.Web.GitHub, Version 1.0.0-beta.60
 
 
 
