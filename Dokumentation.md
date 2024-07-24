@@ -6,8 +6,8 @@ Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentatio
 
 # Datendokumentation
 Ein Klassendiagramm wurde bereits für den Softwareentwurf erstellt.                                                                                  
-Im Teilprogramm des Vertikalgradienten werden die Daten für die x-Koordinate sowie für die gemessenen magnetischen Feldstärkewerte in Höhe 1 und 2 aus der selbst erstellten CSV-Datei Vertikalgradient.csv eingelesen. Die Daten für Höhe 1 und Höhe 2 werden über die Kommandozeile vom Benutzer eingegeben.                                                                                                                                            
-Im Teilprogramm der Isolinienkarte werden die Daten für die x- und y-Koordinate sowie für die gemessene magnetische Feldstärke aus der ebenso selbst erstellten CSV-Datei test.csv eingelesen.
+Im Teilprogramm des Vertikalgradienten werden die Daten für die x-Koordinate sowie für die gemessenen magnetischen Feldstärkewerte in Höhe 1 und 2 aus der selbst erstellten CSV-Datei Vertikalgradient.csv eingelesen und in Listen überführt. Die Daten für Höhe 1 und Höhe 2 werden über die Kommandozeile vom Benutzer eingegeben und in den Variablen double h1 und double h2 gespeichert. Dabei ist die Benutzereingabe so konfiguriert, dass nur positive Eingaben für die Höhe angenommen werden, da negative Eingaben im physikalischen Kontext keinen Sinn ergeben würden.                                                                                                                                            
+Im Teilprogramm der Isolinienkarte werden die Daten für die x- und y-Koordinate sowie für die gemessene magnetische Feldstärke aus der ebenso selbst erstellten CSV-Datei test.csv eingelesen und in Listen abgespeichert.
 
 # Entwicklungsdokumentation
 Beteiligte Personen: Tom Arzig und Julian Milde
