@@ -24,6 +24,9 @@ Auf Github wurden Issues für den Softwareentwurf, die Isolinienkarte und den Ve
 **Entwicklungsschritt 4: Erstellung von Tests und Dokumentation, Arbeit am Github Repository**                                                                                    
 Zuletzt erarbeitete jeder zu seinem jeweiligen Teilprogramm automatische Tests und Dokumentation. Die Tests wurden erst lokal ausprobiert, wo nach einigen Problemen alles reibungslos funktionierte. Als versucht wurde die Programme und Tests auf Github hochzuladen, gab es allerdings viele Probleme, z.B. mit den Workflows. Weiterhin wurde im Wiki die Dokumentation des Projekts vorangetrieben.
 
+**Entwicklungsschritt 5: Vollendung des Projekts**                                                                                                      
+Die Teilprogramme wurden in den Main Branch gemerged und es wurde zusätzlich ein Tutorial-Video zur Erklärung des Projekts angefertigt und hochgeladen.
+
 
 ## Testdokumentation
 
