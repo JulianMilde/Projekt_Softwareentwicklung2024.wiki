@@ -16,7 +16,8 @@ Beteiligte Personen: Tom Arzig und Julian Milde
 Zur Diskussion standen die Entwicklung eines Spiels und die Auswertung der Magnetischen Kartierung im Rahmen des Grundlagenpraktikums des Moduls Einführung in die Geophysik. Die Entscheidung fiel auf die Auswertung der Magnetischen Kartierung. Es sollte eine Isolinienkarte des Messgebiets sowie ein Diagramm des Vertikalgradienten erstellt werden. Außerdem sollte die Tiefe der gefundenen Anomalie berechnet und ein kurzer Auswertungstext ausgegeben werden.
 
 **Entwicklungsschritt 2: Aufteilung der Arbeit, mögliche Umsetzungsvarianten und Einstieg ins Projekt**                                                                                             
-Um die Arbeit möglichst gleichmäßig aufzuteilen, wurde folgende Teilung festgelegt: Julian --> Programmieren der Isolinienkarte; Tom --> Programmieren des Diagramms des Vertikalgradienten, der Tiefenberechnung und des Auswertungstextes. Einlesen in das Thema sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten. Letzten Endes fiel die Wahl auf verschiedene Oxyplot-Pakete. Auf Github wurde ein Repository zum Projekt angelegt, wo bereits die Zielstellung des Projekts bzw. die spezifische Fragestellung festgelegt wurden.
+Um die Arbeit möglichst gleichmäßig aufzuteilen, wurde folgende Teilung festgelegt: Julian --> Programmieren der Isolinienkarte; Tom --> Programmieren des Diagramms des Vertikalgradienten, der Tiefenberechnung und des Auswertungstextes.
+EDanach folgte das Einlesen in das Thema, sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten. Es standen z. Bsp. Scottplot oder auch ThinkGeo zur Diskussion. Letzten Endes fiel die Wahl jedoch auf verschiedene Oxyplot-Pakete. Auf Github wurde ein Repository zum Projekt angelegt, wo bereits die Zielstellung des Projekts bzw. die spezifische Fragestellung festgelegt wurden.
 
 **Entwicklungsschritt 3: Softwareentwurf und Programmierung der Codes**                                                                                                                                                                       
 Auf Github wurden Issues für den Softwareentwurf, die Isolinienkarte und den Vertikalgradienten, sowie für Tests und die Dokumentation erstellt. Der Softwareentwurf wurde in Form von Use-Case-, Aktivitäts- und Klassendiagrammen im Wiki eingestellt. Danach wurde mit der Programmierung der zwei Teilprogramme begonnen, die später zusammengefügt werden sollten. Die Codes für die beiden Programme wurden vom jeweils zuständigen Partner entwickelt.
@@ -26,7 +27,7 @@ Zuletzt erarbeitete jeder zu seinem jeweiligen Teilprogramm automatische Tests u
 
 **Entwicklungsschritt 5: Vollendung des Projekts**                                                                                                      
 Die Teilprogramme wurden in den Main Branch gemerged und es wurde zusätzlich ein Tutorial-Video zur Erklärung des Projekts angefertigt und hochgeladen.
-
+Die einzelnen Versionen/Änderungen können durch die Commits, Issues und Kommentare nachvollzogen werden.
 
 # Testdokumentation
 
