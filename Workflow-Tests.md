@@ -9,12 +9,13 @@ Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentatio
 ## Datendokumentation
 
 ## Entwicklungsdokumentation
-Beteiligte Personen: Tom Arzig und Julian Milde                                                                                                       
+Beteiligte Personen: Tom Arzig und Julian Milde
+                                                                                                       
 **Entwicklungsschritt 1: Finden des Themas der Projektarbeit und Zielsetzung**                                                                                       
 Zur Diskussion standen die Entwicklung eines Spiels und die Auswertung der Magnetischen Kartierung im Rahmen des Grundlagenpraktikums des Moduls Einführung in die Geophysik. Die Entscheidung fiel auf die Auswertung der Magnetischen Kartierung. Es sollte eine Isolinienkarte des Messgebiets sowie ein Diagramm des Vertikalgradienten erstellt werden. Außerdem sollte die Tiefe der gefundenen Anomalie berechnet und ein kurzer Auswertungstext ausgegeben werden.
 
-**Entwicklungsschritt 2: Mögliche Umsetzungsvarianten**                                                                                             
-Einlesen in das Thema sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten. Letzten Endes fiel die Wahl auf verschiedene Oxyplot-Pakete.
+**Entwicklungsschritt 2: Mögliche Umsetzungsvarianten und Einstieg ins Projekt**                                                                                             
+Einlesen in das Thema sowie in die Möglichkeiten der Umsetzung eines solchen Projekts. Es wurde nach C#-Paketen gesucht, mit denen Diagramme und vor allem Isolinienkarten erstellt werden konnten. Letzten Endes fiel die Wahl auf verschiedene Oxyplot-Pakete. Auf Github wurde ein Repository zum Projekt angelegt, wo bereits die Zielstellung des Projekts bzw. die spezifische Fragestellung festgelegt wurden.
 
 **Entwicklungsschritt 3: Softwareentwurf, Aufteilung der Arbeit und Programmierung der Codes**                                                                       
 Um die Arbeit möglichst gleichmäßig aufzuteilen, wurde folgende Teilung festgelegt: Julian --> Programmieren der Isolinienkarte; Tom --> Programmieren des Diagramms des Vertikalgradienten, der Tiefenberechnung und des Auswertungstextes.                                                                                                    
