@@ -24,7 +24,10 @@ Für TestIsolineProj:
 - OxyPlot.Core, Version 2.1.0
 - OxyPlot.WindowsForms, Version 2.1.0                                                                                                                 
 Für VerticalGradient:
-
+- OxyPlot.Core, Version 2.1.2
+- OxyPlot.SkiaSharp, Version 2.1.2                                                                                                                   
+Für TestVerticalGradient:
+-
 
 
 # Benutzerdokumentation
