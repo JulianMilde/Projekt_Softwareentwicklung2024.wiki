@@ -43,7 +43,7 @@ Die Methodendokumentation wurde im Code durchgeführt (mithilfe von Dokumentatio
 
 # Datendokumentation
 Ein Klassendiagramm wurde bereits für den Softwareentwurf erstellt, von diesen sind wir jedoch teils abgewichen. Auch hier lassen sich Informationen zur Datendokumentation bei der durch Doxygen erstellten Dokumentation finden.                                                                               
-Im Teilprogramm des Vertikalgradienten werden die Daten für die x-Koordinate sowie für die gemessenen magnetischen Feldstärkewerte in Höhe 1 und 2 aus der selbst erstellten CSV-Datei Vertikalgradient.csv eingelesen und in double Listen überführt. Die Daten für Höhe 1 und Höhe 2 werden über die Kommandozeile vom Benutzer eingegeben und in den Variablen double h1 und double h2 gespeichert. Dabei ist die Benutzereingabe so konfiguriert, dass nur positive Eingaben für die Höhe angenommen werden, da negative Eingaben im physikalischen Kontext keinen Sinn ergeben würden. Die Daten werden verarbeitet und Interpoliert, die Ausgabe erfolgt in Form eines Diagrammes des Vertikalgradienten Vertikalgradient.svg sowie der Ausgabe der Tiefe und des Auswertungstextes über die Konsole.                                                                                                                                           
+Im Teilprogramm des Vertikalgradienten werden die Daten für die x-Koordinate sowie für die gemessenen magnetischen Feldstärkewerte in Höhe 1 und 2 aus der selbst erstellten CSV-Datei Vertikalgradient.csv eingelesen und in double Listen überführt. Die Daten für Höhe 1 und Höhe 2 werden über die Kommandozeile vom Benutzer eingegeben und in den Variablen double h1 und double h2 gespeichert. Dabei ist die Benutzereingabe so konfiguriert, dass nur positive Eingaben für die Höhe angenommen werden, da negative Eingaben im physikalischen Kontext keinen Sinn ergeben würden. Die Daten werden verarbeitet, die Ausgabe erfolgt in Form eines Diagrammes des Vertikalgradienten Vertikalgradient.svg sowie der Ausgabe der Tiefe und des Auswertungstextes über die Konsole.                                                                                                                                           
 Im Teilprogramm der Isolinienkarte werden die Daten für die x- und y-Koordinate sowie für die gemessene magnetische Feldstärke aus der ebenso selbst erstellten CSV-Datei test.csv eingelesen und in double Listen abgespeichert und interpoliert. Die Daten werden verarbeitet und in Form einer Isolinienkarte wieder ausgegeben.                                                                                                                
 Die Datenverarbeitung wurde erfolgreich implementiert und lokal getestet.
 
@@ -116,3 +116,57 @@ Im nächsten Abschnitt, der mit "job" beginnt, wird definiert, dass der Buildvor
 Danach kommt ein Abschnitt, der verschiedene Schritte definiert. Zuerst wird das Repository geklont, damit ein Zugriff auf den Code ermöglicht wird. Daraufhin .NET-Version 8.0.x installiert, um die benötigte Entwicklungsumgebung herzustellen.
 Des Weiteren werden alle NuGet-Abhängigkeiten und Pakete wiederhergestellt. Bevor die Tests erfolgen können wird das Haupt- und das Testprogramm gebaut. Danach werden dann die entsprechenden Tests durchgeführt (siehe Testprojekt). Als letztes wird dann nochmal die Umgebungskonfiguration kontrolliert.
 Wie bereits bei der Testdokumentation erklärt, haben wir uns dazu entschieden die Test zu erst lokal und dann über Github Actions auszuführen. Eine Absprache, welche Tests durchgeführt werden sollen erfolgt nicht direkt stattdessen wurden die jeweiligen Tests bei Github angeschaut.
+
+# API
+## Isolinienkarte
+
+**Klasse:**
+ScalarFieldPoint
+Repräsentiert einen einzelnen Punkt in dem Skalarfeld.
+
+**Attribute:**
+double X: Gibt die X-Koordinate des Punktes zurück.
+double Y: Gibt die Y-Koordinate des Punktes zurück.
+double Scalar: Gibt den Skalarwert des Punktes zurück.
+
+**Konstruktor:**
+ScalarFieldPoint(double x, double y, double scalar): Initialisiert eine neue Instanz der Klasse ScalarFieldPoint.
+
+
+**Klasse:**
+ScalarField
+Repräsentiert das gesamte Skalarfeld und bietet die Interpolationsmethoden.
+
+**Attribute**
+double MinX: Gibt den minimalen X-Wert im Skalarfeld zurück.
+double MaxX: Gibt den maximalen X-Wert im Skalarfeld zurück.
+double MinY: Gibt den minimalen Y-Wert im Skalarfeld zurück.
+double MaxY: Gibt den maximalen Y-Wert im Skalarfeld zurück.
+int ResolutionX: Die Auflösung in der X-Richtung.
+int ResolutionY: Die Auflösung in der Y-Richtung.
+
+**Konstruktor:**
+ScalarField(List<ScalarFieldPoint> points, int resolutionX, int resolutionY): Initialisiert eine neue Instanz der Klasse ScalarField.
+
+**Methoden:**
+double[,] Interpolate(): Führt eine bilineare Interpolation durch, um ein 2D-Array der interpolierten Werte zu erzeugen.
+private double BilinearInterpolate(double x, double y): Führt eine bilineare Interpolation an den angegebenen Koordinaten durch.
+
+
+**Klasse:**
+CsvReader
+Bietet Methoden zum asynchronen Lesen von Skalarfeldpunkten aus einer CSV-Datei.
+
+**Methoden:**
+static async Task<List<ScalarFieldPoint>> ReadCsvAsync(string filePath): Liest Skalarfeldpunkte asynchron aus der angegebenen CSV-Datei.
+
+
+**Klasse:**
+Program
+Hauptprogramm zum Demonstrieren der Skalarfeldinterpolation und des Plottens.
+
+**Methoden:**
+static async Task Main(string[] args): Einstiegspunkt des Programms.
+static double[] ArrayFromRange(double min, double max, int count): Generiert ein Array von Werten zwischen min und max in der angegebenen Auflösung.
+static double[] GenerateContourLevels(double min, double max, int levels): Generiert eine Liste von Isolinien-Ebenen zwischen min und max.
+static void SavePlotAsImage(PlotModel model, string filePath): Speichert das Plotmodell als PNG-Datei.
