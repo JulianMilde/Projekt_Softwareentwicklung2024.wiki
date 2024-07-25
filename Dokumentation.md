@@ -120,53 +120,171 @@ Wie bereits bei der Testdokumentation erklärt, haben wir uns dazu entschieden d
 # API
 ## Isolinienkarte
 
-**Klasse:**
-ScalarFieldPoint
-Repräsentiert einen einzelnen Punkt in dem Skalarfeld.
+**Klasse:**  
+`ScalarFieldPoint`  
+Repräsentiert einen Punkt in einem Skalarfeld.
 
 **Attribute:**
-double X: Gibt die X-Koordinate des Punktes zurück.
-double Y: Gibt die Y-Koordinate des Punktes zurück.
-double Scalar: Gibt den Skalarwert des Punktes zurück.
+- `double X`  
+  Gibt die X-Koordinate des Punktes zurück.
+
+- `double Y`  
+  Gibt die Y-Koordinate des Punktes zurück.
+
+- `double Scalar`  
+  Gibt den Skalarwert an der Stelle zurück.
 
 **Konstruktor:**
-ScalarFieldPoint(double x, double y, double scalar): Initialisiert eine neue Instanz der Klasse ScalarFieldPoint.
+- `ScalarFieldPoint(double x, double y, double scalar)`  
+  Initialisiert eine neue Instanz der Klasse `ScalarFieldPoint`.
 
 
-**Klasse:**
-ScalarField
-Repräsentiert das gesamte Skalarfeld und bietet die Interpolationsmethoden.
+**Klasse:**  
+`ScalarField`  
+Repräsentiert das gesamte Skalarfeld und bietet Interpolationsmethoden.
 
-**Attribute**
-double MinX: Gibt den minimalen X-Wert im Skalarfeld zurück.
-double MaxX: Gibt den maximalen X-Wert im Skalarfeld zurück.
-double MinY: Gibt den minimalen Y-Wert im Skalarfeld zurück.
-double MaxY: Gibt den maximalen Y-Wert im Skalarfeld zurück.
-int ResolutionX: Die Auflösung in der X-Richtung.
-int ResolutionY: Die Auflösung in der Y-Richtung.
+**Attribute:**
+- `double MinX`  
+  Gibt den minimalen X-Wert im Skalarfeld zurück.
+
+- `double MaxX`  
+  Gibt den maximalen X-Wert im Skalarfeld zurück.
+
+- `double MinY`  
+  Gibt den minimalen Y-Wert im Skalarfeld zurück.
+
+- `double MaxY`  
+  Gibt den maximalen Y-Wert im Skalarfeld zurück.
+
+- `int ResolutionX`  
+  Die Auflösung in der X-Richtung.
+
+- `int ResolutionY`  
+  Die Auflösung in der Y-Richtung.
 
 **Konstruktor:**
-ScalarField(List<ScalarFieldPoint> points, int resolutionX, int resolutionY): Initialisiert eine neue Instanz der Klasse ScalarField.
+- `ScalarField(List<ScalarFieldPoint> points, int resolutionX, int resolutionY)`  
+  Initialisiert eine neue Instanz der Klasse `ScalarField`.
 
 **Methoden:**
-double[,] Interpolate(): Führt eine bilineare Interpolation durch, um ein 2D-Array der interpolierten Werte zu erzeugen.
-private double BilinearInterpolate(double x, double y): Führt eine bilineare Interpolation an den angegebenen Koordinaten durch.
+- `public double[,] Interpolate()`  
+  Führt eine bilineare Interpolation durch, um ein 2D-Array der interpolierten Werte zu erzeugen.
+
+- `private double BilinearInterpolate(double x, double y)`  
+  Führt eine bilineare Interpolation an den angegebenen Koordinaten durch.
 
 
-**Klasse:**
-CsvReader
+**Klasse:**  
+`CsvReader`  
 Bietet Methoden zum asynchronen Lesen von Skalarfeldpunkten aus einer CSV-Datei.
 
 **Methoden:**
-static async Task<List<ScalarFieldPoint>> ReadCsvAsync(string filePath): Liest Skalarfeldpunkte asynchron aus der angegebenen CSV-Datei.
+- `public static async Task<List<ScalarFieldPoint>> ReadCsvAsync(string filePath)`  
+  Liest Skalarfeldpunkte asynchron aus der angegebenen CSV-Datei.
 
-
-**Klasse:**
-Program
+**Klasse:**  
+`Program`  
 Hauptprogramm zum Demonstrieren der Skalarfeldinterpolation und des Plottens.
 
 **Methoden:**
-static async Task Main(string[] args): Einstiegspunkt des Programms.
-static double[] ArrayFromRange(double min, double max, int count): Generiert ein Array von Werten zwischen min und max in der angegebenen Auflösung.
-static double[] GenerateContourLevels(double min, double max, int levels): Generiert eine Liste von Isolinien-Ebenen zwischen min und max.
-static void SavePlotAsImage(PlotModel model, string filePath): Speichert das Plotmodell als PNG-Datei.
+- `static async Task Main(string[] args)`  
+  Einstiegspunkt des Programms.
+
+- `static double[] ArrayFromRange(double min, double max, int count)`  
+  Generiert ein Array von Werten zwischen `min` und `max` in der angegebenen Auflösung.
+
+- `static double[] GenerateContourLevels(double min, double max, int levels)`  
+  Generiert eine Liste von Isolinien-Ebenen zwischen `min` und `max`.
+
+- `static void SavePlotAsImage(PlotModel model, string filePath)`  
+  Speichert den Plot als PNG-Datei.
+
+
+## Vertikalgradient
+
+**Klasse:**
+AnomalyAnalyzer  
+Analysiert Anomalien, indem ein Vertikalgradient-Diagramm erstellt und eine Tiefenberechnung durchgeführt wird.
+
+**Unterklasse:**
+CSVReader  
+Stellt Methoden zum Lesen von Werten aus einer CSV-Datei zur Verfügung.
+
+**Attribute:**
+- `List<double> XValues`  
+  Gibt die X-Koordinaten der Punkte zurück.
+
+- `List<double> BH1Values`  
+  Gibt die Werte der magnetischen Feldstärke in Höhe 1 zurück.
+
+- `List<double> BH2Values`  
+  Gibt die Werte der magnetischen Feldstärke in Höhe 2 zurück.
+
+**Konstruktor:**
+- `CSVReader(string filePath)`  
+  Initialisiert eine neue Instanz der Klasse CSVReader und liest Werte aus der angegebenen CSV-Datei ein.
+
+**Methoden:**
+- `private void ReadCSV(string filePath)`  
+  Liest Werte aus der CSV-Datei und speichert sie in den Attributen `XValues`, `BH1Values` und `BH2Values`.
+
+**Unterklasse:**
+GradientCalculator  
+Berechnet die Gradienten und die Tiefe der Anomalie.
+
+**Attribute:**
+- `List<double> Gradients`  
+  Gibt die berechneten Gradienten zurück.
+
+- `int MaxGradientIndex`  
+  Gibt den Index des maximalen Gradienten zurück.
+
+**Konstruktor:**
+- `GradientCalculator(List<double> bH1Values, List<double> bH2Values, double h1, double h2)`  
+  Initialisiert eine neue Instanz der Klasse GradientCalculator, berechnet die Gradienten und sucht den Index des maximalen Gradienten.
+
+**Methoden:**
+- `private void CalculateGradients(List<double> bH1Values, List<double> bH2Values, double h1, double h2)`  
+  Berechnet die Gradienten basierend auf den Messwerten und den Höhen `h1` und `h2`.
+
+- `private void FindMaxGradientIndex()`  
+  Bestimmt den Index des maximalen Gradienten.
+
+- `public double CalculateDepth(double h1, double h2, double bH1, double bH2)`  
+  Berechnet die Tiefe der Anomalie anhand der Höhen und der magnetischen Feldstärke.
+
+**Unterklasse:**
+PlotGenerator  
+Verantwortlich für das Erstellen des Vertikalgradient-Diagramms.
+
+**Attribute:**
+- `List<double> xValues`  
+  Gibt die X-Koordinaten der Punkte zurück.
+
+- `List<double> gradients`  
+  Gibt die berechneten Gradienten zurück.
+
+**Konstruktor:**
+- `PlotGenerator(List<double> xValues, List<double> gradients)`  
+  Initialisiert eine neue Instanz der Klasse PlotGenerator mit den angegebenen Werten für `xValues` und `gradients`.
+
+**Methoden:**
+- `public void CreatePlot()`  
+  Erstellt ein Diagramm des Vertikalgradienten und speichert es als SVG-Datei.
+
+**Methode:**
+- `public void AnalyzeAnomaly(string filePath, double h1, double h2)`  
+  Führt die Analyse der Anomalie durch, indem Instanzen von `CSVReader`, `GradientCalculator` und `PlotGenerator` erstellt werden. Berechnet die Tiefe, erstellt das Diagramm und gibt einen Auswertungstext aus.
+
+
+**Klasse:**
+Program  
+Hauptprogramm zum Einlesen der Höhenwerte und zum Aufrufen von `AnomalyAnalyzer`.
+
+**Methoden:**
+- `static void Main(string[] args)`  
+  Einstiegspunkt des Programms. Liest die Höhenwerte von der Konsole ein und ruft die Methode `AnalyzeAnomaly` auf.
+
+- `static double ReadDouble(string prompt)`  
+  Liest eine Gleitkommazahl von der Konsole ein, behandelt falsche Eingaben und gibt den Wert zurück.
+
